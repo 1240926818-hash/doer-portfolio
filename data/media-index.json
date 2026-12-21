@@ -1,0 +1,92 @@
+{
+  "f1": [
+    {
+      "time": 12.69,
+      "image": "films/f1-face.webp",
+      "caption": "头盔内的表情特写"
+    },
+    {
+      "time": 38.069,
+      "image": "films/f1-race.webp",
+      "caption": "赛道群像与竞速空间"
+    },
+    {
+      "time": 164.965,
+      "image": "films/f1-return.webp",
+      "caption": "赛后人物叙事"
+    }
+  ],
+  "comeback": [
+    {
+      "time": 34.381,
+      "image": "films/comeback-contrast.webp",
+      "caption": "高低站位形成角色反差"
+    },
+    {
+      "time": 103.144,
+      "image": "films/comeback-expression.webp",
+      "caption": "近景捕捉人物表情"
+    },
+    {
+      "time": 148.985,
+      "image": "films/comeback-action.webp",
+      "caption": "动作场面推动冲突"
+    }
+  ],
+  "critical": [
+    {
+      "time": 14.925,
+      "image": "films/critical-people.webp",
+      "caption": "人物近景建立危机感"
+    },
+    {
+      "time": 34.825,
+      "image": "films/critical-launch.webp",
+      "caption": "火箭升空扩大叙事尺度"
+    },
+    {
+      "time": 64.675,
+      "image": "films/critical-space.webp",
+      "caption": "太空人物与天体的尺度对照"
+    }
+  ],
+  "showreel": [
+    {
+      "time": 12.119,
+      "image": "films/reel-space.webp",
+      "caption": "太空远景与体积光"
+    },
+    {
+      "time": 28.277,
+      "image": "films/reel-dust.webp",
+      "caption": "人物与环境的尺度关系"
+    },
+    {
+      "time": 44.435,
+      "image": "films/reel-person.webp",
+      "caption": "近景转入人物情绪"
+    }
+  ],
+  "spring": [
+    {
+      "time": 46.906,
+      "image": "films/spring-relationship.webp",
+      "caption": "双人同框建立人物关系"
+    },
+    {
+      "time": 78.177,
+      "image": "films/spring-conflict.webp",
+      "caption": "办公空间与人物站位表现权力差"
+    },
+    {
+      "time": 109.448,
+      "image": "films/spring-rain-proof.webp",
+      "caption": "雨夜奔跑以环境光与运动强化情绪"
+    },
+    {
+      "time": 171.99,
+      "image": "films/spring-reaction.webp",
+      "caption": "车内近景表现情绪反应"
+    }
+  ]
+}
