@@ -131,3 +131,134 @@ html{scroll-padding-top:115px}.hero-inner{padding-top:20px}.hero h1{font-size:cl
 .asset-view-image{height:min(65dvh,620px)}
 .asset-view-image img{height:100%;width:100%;max-height:none;object-fit:contain}
 @media(max-width:750px){.asset-case-images .asset-card-image{aspect-ratio:16/9}.asset-case-images{grid-template-columns:1fr;gap:17px}.asset-case-images .asset-card-caption{display:flex;flex-direction:row;justify-content:space-between;gap:8px}.asset-case-images .asset-card-caption strong{font-size:14px}.asset-case-images .asset-card-caption span{font-size:12px}.asset-view-image{height:min(58dvh,480px)}}
+
+/* Phone layout: one lead frame, full-width film covers, and a dedicated player. */
+@media screen and (max-width: 750px) {
+  :root { --phone-gutter: clamp(18px, 5.65vw, 34px); }
+
+  .site-header {
+    padding-inline: var(--phone-gutter);
+    gap: 0 12px;
+  }
+  .site-header nav a[href="#assets"] { color: inherit; }
+
+  .hero-inner {
+    max-width: 570px;
+    gap: 22px;
+    padding: 28px var(--phone-gutter) 24px;
+  }
+  .hero-copy .overline { font-size: 12px; }
+  .hero h1 {
+    font-size: clamp(34px, 10.3vw, 57px);
+    line-height: 1.13;
+    margin: 8px 0 12px;
+  }
+  .hero-description {
+    font-size: 15px;
+    line-height: 1.65;
+    max-width: 34ch;
+  }
+  .film-meta { margin: 13px 0 4px; }
+  .hero-proof { margin-bottom: 16px; }
+  .hero-actions { gap: 16px; }
+  .hero-actions .play-primary { min-height: 46px; }
+  .hero-art { display: block; height: auto; min-height: 0; }
+  .hero-art .frame-secondary { display: none; }
+  .hero-art .frame-main {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    margin: 0;
+    aspect-ratio: 5 / 5.4;
+    overflow: hidden;
+    border: 0;
+    box-shadow: none;
+  }
+  .hero-art .frame-main img {
+    display: block;
+    object-position: 50% 45%;
+    transform: none;
+  }
+  .hero-art .frame-play {
+    inset: auto auto 15px 15px;
+    transform: none;
+  }
+  .hero-art .frame-caption { display: none; }
+  .hero-bottom { padding: 3px var(--phone-gutter); }
+
+  .section { padding-inline: var(--phone-gutter); }
+  .section-title h2 { font-size: clamp(31px, 9vw, 48px); }
+  .proof-section .proof-grid {
+    grid-auto-flow: column;
+    grid-auto-columns: min(64%, 245px);
+    grid-template-columns: none;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 3px 3px 12px;
+  }
+  .proof-section .proof-card { scroll-snap-align: start; }
+  .proof-section .proof-card .proof-caption { font-size: 13px; }
+
+  .film-grid { gap: 24px; }
+  .card-info { padding-block: 12px 17px; }
+  .card-info .round-button { display: none; }
+  .portrait-feature {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+    align-items: start;
+    padding: 20px 0 0;
+    gap: 16px;
+    margin-top: 23px;
+    border-width: 1px 0 0;
+    background: transparent;
+  }
+  .portrait-copy .overline { line-height: 1.45; }
+  .portrait-copy h3 { font-size: clamp(24px, 7vw, 37px); }
+  .portrait-actions .play-primary { min-height: 44px; }
+  .f1-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .f1-row .f1-image { width: 100%; aspect-ratio: 16 / 9; }
+  .f1-row > .outline { grid-column: 1; }
+
+  .asset-toolbar select,
+  .asset-toolbar input,
+  .script-search input { min-height: 44px; font-size: 16px; }
+  .script-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .script-row .script-name { grid-column: 1 / -1; grid-row: 1; }
+  .script-row .script-format { grid-column: 2; grid-row: 2; }
+
+  .film-dialog,
+  .film-dialog.portrait {
+    width: 100%;
+    max-width: 100%;
+    max-height: 100dvh;
+    margin: auto 0 0;
+    padding-bottom: env(safe-area-inset-bottom);
+    border-inline: 0;
+    background: #101614;
+  }
+  .film-dialog .dialog-bar {
+    padding: 6px var(--phone-gutter);
+    background: #141b17;
+  }
+  .film-dialog .film-viewer { gap: 16px; padding: 0; }
+  .film-dialog .film-viewer > aside { padding: 0 var(--phone-gutter) 26px; }
+  .film-dialog .video-shell { min-width: 0; background: #080b09; }
+  .film-dialog video { display: block; object-fit: contain; margin-inline: auto; }
+  .film-dialog.portrait video {
+    height: auto;
+    width: auto;
+    max-height: min(72dvh, 650px);
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .site-header { gap: 0 8px; padding-inline: 13px; }
+  .hero-inner { padding-top: 23px; }
+  .portrait-feature { gap: 12px; }
+  .portrait-copy h3 { font-size: 24px; }
+}
